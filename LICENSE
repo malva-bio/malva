@@ -1,86 +1,49 @@
-Copyright (c) 2026 Daniel León-Periñán, Nikolaos  Karaiskos  and
-Nikolaus  Rajewsky  Max  Delbrück Center for Molecular  Medicine
-(MDC), Berlin, Germany
+ACADEMIC RESEARCH LICENSE AND TERMS OF USE
 
-MDC (Licensor) grants to Licensee free of charge a non‐exclusive,
-non‐transferable, non‐sublicensable right and license to use com‐
-puter software called MALVA (the "Software") solely for  internal
-academic  purposes (the "Licensed Use") under the following terms
-and conditions.
+1. Parties, scope and definitions
 
-For the purposes of this Agreement, Licensed Use  means  non‐com‐
-mercial  research, teaching, scientific evaluation and validation
-conducted within a university or other non‐profit research insti‐
-tution. Licensed Use exclude, without limitation, commercial  re‐
-search,  clinical  use,  diagnostics  use,  contract research for
-third parties, provision of services to third parties, use  in  a
-commercial product or service, or any use intended to obtain com‐
-mercial advantage or monetary compensation.
+These terms (the “Agreement”) govern the use of the following resources made available by the Max-Delbrück-Centrum für Molekulare Medizin in der Helmholtz-Gemeinschaft (“MDC”): (a) MALVA, the computer program, including any source code or object code actually provided by MDC and accompanying documentation (the “Software”); (b) MALVA Index, the collection of indexed datasets, including associated indexing structures and metadata made available by MDC (the “Index”); and (c) MALVA Explorer, the online research interface operated or made available by MDC (the “Online Service”). Together, these are the “Licensed Resources”. The individual or legal entity accepting these terms is the “Licensee”. Rights under this Agreement apply only to resources actually made available to Licensee and do not constitute an entitlement to delivery, source code or continued access. The Agreement takes effect when Licensee accepts these terms before access or use, or, where acceptance is validly obtained by another method, on such acceptance.
 
-1. Grant of license:
-   Licensee may
-   a.   install,  copy,  modify, and/or create derivatives of the
-Software, in source code and/or object code form, solely for  the
-Licensed  Use  on computers or systems owned, leased or otherwise
-controlled by Licensee. Any modifications  or  derivatives  shall
-remain subject to the terms of this Agreement;
-   b.   make such copies of the Software as are reasonably neces‐
-sary for backup, archival and internal research purposes;
-   c.   publish  scientific  results  obtained through use of the
-Software, provided that no confidential information  or  substan‐
-tial portions of the Software source code are disclosed. Publica‐
-tions  resulting from the use of the Software shall appropriately
-cite the  corresponding  scientific  publication  describing  the
-Software in accordance to good scientific practice;
-   d.   include  the  above  copyright notice and this permission
-notice in all copies or substantial portions of the Software.
+2. Permitted academic use
 
-2. Restrictions: 
-   Licensee shall not
-   a.   Use, reproduce, distribute, modify or exploit  the  Soft‐
-ware or any derivatives thereof except as expressly permitted un‐
-der  this  Agreement. commercial use including but not limited to
-use in a commercial product or service, use by a  for‐profit  en‐
-tity or use to generate revenue is expressly prohibited without a
-separate  written  license  (for  commercial licensing inquiries,
-contact:    Daniel    LeÃ³n‐PeriÃ±Ã¡n     daniel.leonperinan@mdc‐
-berlin.de).
-   b.   reverse  engineer,  decompile or disassemble the Software
-in object code format, source code format or merge  any  part  of
-the Software except to the extent expressly permitted by applica‐
-ble mandatory law;
-   c.   rent,  lease, sell, sub‐license, assign, transfer or oth‐
-erwise grant any rights in the Software to any third party;
-   d.   remove, alter obscure any copyright  notices,  labels  or
-other  trademarks  from  the Software or other materials received
-from MDC; or
-   e.   make the Software, in whole or in part, available to  any
-third party without MDC’s prior written consent.
-   Any breach of this Agreement shall automatically terminate the
-rights granted under this License.
+“Licensed Use” means non-commercial research, scientific evaluation and validation, and teaching conducted by or within a university or other non-profit research institution for its own academic purposes. This includes exploratory analysis of publicly available single-cell RNA-seq data, academic presentations and scientific publications. Public or private third-party funding does not, by itself, make research commercial, provided that the activity is not performed as an economic service for a third party and does not confer an exclusive commercial exploitation benefit on that party. Use by commercial entities, fee-based contract research, commercial services, use in commercial products, and use intended primarily to generate revenue or a commercial advantage are excluded and require a separate written license from MDC (for commercial licensing inquiries contact: Daniel León-Periñán daniel.leonperinan@mdc-berlin.de).
 
-3. Intellectual Property Rights
-   a.   Title  to  and  ownership  to  the Software including all
-copyrights, patent rights, trade  secrets  and  other  IP  rights
-shall remain exclusively with MDC.
-   b.   Except for the rights expressly granted under this Agree‐
-ment,  no  rights or licenses are granted, whether express or im‐
-plied.
+3. License grant
 
-4. Responsibility
-   a.   Licensee shall be solely responsible for  the  management
-and  control of its use of the Software including but not limited
-to determining the suitability of the Software for  its  intended
-research  purposes and ensuring that the Software is used only by
-appropriately qualified personnel.
-   b.   Licensee shall be solely responsible  for  the  accuracy,
-completeness and compliance of all data processed using the Soft‐
-ware,  the input of such data and the application of all informa‐
-tion provided by the Software.
+Subject to compliance with this Agreement, MDC grants Licensee, free of charge, a non-exclusive, non-transferable and non-sublicensable right, for the term of this Agreement, to use the Licensed Resources solely for Licensed Use, to the extent MDC is entitled to grant such rights. Where MDC supplies downloadable Software, Licensee may install and run it on systems under Licensee’s control; make reasonably necessary internal, backup and archival copies; and modify it and create derivative versions for Licensed Use only. These permissions do not authorize distribution or disclosure of Software or modified versions to third parties. Licensee may access, query and analyse the Index and extract and retain individual datasets or results to the extent made available for such purposes by MDC, subject to Sections 4 and 6. Where MDC expressly provides the Index for local use, Licensee may make copies reasonably necessary for that authorized use. Access to the Online Service is limited to interfaces and access methods authorized by MDC and does not grant rights to its underlying software or infrastructure. Licensee shall retain existing copyright and attribution notices in authorized copies and modifications.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF  ANY  KIND,
-EXPRESS  OR  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
-OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE  AND  NONIN‐
-FRINGEMENT.  IN  NO EVENT SHALL MDC BE LIABLE FOR ANY CLAIM, DAM‐
-AGES ARISING FROM, OUT OF OR IN CONNECTION WITH THE  SOFTWARE  OR
-ITS USE.
+4. Restrictions
+
+Licensee shall not (a) sell, rent, lease, distribute, sublicense, assign or otherwise make the Software, the Index, substantial parts thereof or modified versions of the Software available to third parties without MDC’s prior consent; (b) provide third parties with access to the Licensed Resources as a commercial service; (c) systematically scrape, crawl or bulk-download the Index or results from the Online Service, or extract or reutilize substantial parts of the Index or repeatedly and systematically extract or reutilize insubstantial parts thereof, except where expressly authorized by MDC or mandatory law; (d) circumvent technical access controls, except where permitted by mandatory law; (e) remove or obscure copyright, authorship or other proprietary notices; or (f) use the Licensed Resources in violation of applicable law. These restrictions do not limit rights independently obtained in underlying third-party datasets or publication rights under Section 6. Mandatory statutory rights, including under applicable software and database copyright law and statutory text and data mining exceptions, remain unaffected.
+
+5. No clinical or medical use
+
+The Licensed Resources are intended solely for research and education. They have not been validated for clinical, diagnostic or therapeutic decision-making and are not intended to constitute medical advice or to serve as medical devices authorized for clinical use. Licensee must not use them for patient care, diagnosis, treatment decisions or other clinical applications. Research results must not be interpreted as clinically validated findings.
+
+6. Research data, results and publications
+
+The Licensed Resources may incorporate or provide access to data from public repositories, including GEO, Human Cell Atlas (HCA), SRA and CNGB. Inclusion in the Index or availability through the Online Service does not grant any additional rights in underlying third-party data. Third-party data remain subject to the applicable repository terms, licenses, consent restrictions and legal requirements. Licensee is responsible for lawful data access, input, processing, sharing and publication, including data protection and research ethics obligations. Licensee may publish independently generated scientific findings and presentations resulting from Licensed Use, provided that publication does not disclose non-public Software source code, confidential information or third-party material without authorization. In case of publications resulting from the use of the Licensed Resources Licensee shall appropriately cite the relevant publication identified in the documentation and appropriately acknowledge underlying datasets and their sources in accordance with good scientific practice.
+
+7. Intellectual property
+
+All rights in the Licensed Resources, including copyright in the Software and any copyright or sui generis database rights in the Index, to the extent such rights exist, remain with MDC or the respective rights holders. No rights are granted except those expressly stated. Rights in original contributions made by Licensee to modifications of the Software remain with their respective rights holders under applicable law; however, any use of a modified version containing the Software remains subject to this Agreement. No transfer of ownership or general right to exploit the Licensed Resources is implied. Third-party components and underlying datasets remain governed by their applicable licenses; MDC shall identify separately applicable third-party terms where required.
+
+8. Licensee responsibilities
+
+Licensee is responsible for assessing whether the Licensed Resources is suitable for its research purposes, ensuring that only appropriately qualified and authorized personnel use them, and verifying the accuracy, completeness, interpretation and scientific validity of data and outputs. MDC does not undertake to provide maintenance, updates, support, uninterrupted access or continued availability unless separately agreed.
+
+9. Free provision; defects and liability
+
+THE LICENSED RESOURCES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NONINFRINGEMENT OR OF THE RESULTS BEING ERROR-FREE OR UP-TO-DATE. MDC remains liable without limitation for intent and gross negligence, for injury to life, body or health where legally required, and in all other cases in which liability cannot lawfully be excluded or limited. In all other cases MDC’s liability is excluded to the extent permitted by applicable law including but not limited to liability for any claims or direct, indirect, incidental, or consequential damages arising from, out of, or in connection with the Licensed Resources or their use. Nothing in this Agreement limits mandatory statutory rights or liability.
+
+10. Termination and consequences
+
+This Agreement continues until terminated. Licensee may terminate at any time by ceasing use of the Licensed Resources and deleting copies of the Software and Index held solely under this Agreement, except copies whose retention is legally required. MDC may terminate for material breach if Licensee fails to remedy the breach within a reasonable period following notice; no cure period is required where cure is impossible, the breach is particularly serious or immediate termination is otherwise justified. MDC may discontinue provision of the free Online Service or remote access to the Index prospectively on reasonable notice where practicable; this does not by itself revoke a separately granted right to use downloaded Software or locally supplied Index copies. On termination of the relevant license, Licensee shall cease the affected use and delete affected copies of the Software and Index and modifications containing the Software, subject to mandatory retention obligations. Rights independently obtained in underlying datasets, rights to retain and publish independently generated research results in accordance with Section 6, and obligations intended to survive termination remain unaffected.
+
+11. Amendments
+
+MDC may publish revised terms for future licenses and future access to the Online Service or the Index. Changes to an existing agreement require valid agreement of the parties; mere publication of revised terms does not amend an existing license. Continued use constitutes acceptance of amended terms only where a legally effective acceptance mechanism is used.
+
+12. Governing law and general provisions
+
+This Agreement is governed by the laws of the Federal Republic of Germany, excluding conflict-of-law rules to the extent legally permissible. Mandatory provisions of applicable law remain unaffected. If any provision is invalid, the remaining provisions remain effective; statutory rules apply in place of the invalid provision. Any separate commercial license or other written agreement expressly governing the Licensed Resources prevails to the extent of a conflict.
